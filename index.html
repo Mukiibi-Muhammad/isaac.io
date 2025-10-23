@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/beb055627f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portifolio">Portifolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>OPERATIONS MANAGER</p>
+                <h1>I AM <span>SALONGO</span><br> ISAAC SENYONJO</h1>
+            </div>
+
+        </div>
+    </div>
+    <!-- About -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/download (2).jfif" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Isaac Sseonyonjo, is a reverted moslem from a protestant family of 5 children. I was born on 15/10/1988 at Mengo Hospital am a 3rd born of Nabukenya Mary & SSekayombya Dickson(Late). Am a Munyoro by tribe from Kakumiro Dstrict(Bugangazi county) <br/>My elder brother is Oscar Peter Mbabali kaka Diamond Oscar and he is a Uganda artist, Elder sister Angella Nakyeyune and young sister Sharon Nazziwa are residing in UAE and last born Abel Muyanja died in 2016</p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Technical & Operational</span><br>Process documentation and workflow design</li>
+                            <li><span>Soft Skills</span><br>Leadership and Team coordination</li>
+                            <li><span>Industry Knowledge</span><br>Uganda labor export standards and international recruitment processes</li>
+                        </ul>
+                    </div>
+                      <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Recruitment of over 500+ candidates</span><br>Led recruitment operations for 500+ candidates annually in collaboration with 50+ agents</li>
+                            <li><span>Placement Management</span><br>Improved placement turnaround time by 25% through better scheduling and document tracking</li>
+                            <li><span>Oversee coordination</span><br>Coordinates with overseas partners to match candidates skills with employer needs</li>
+                            <li><span>Oversee coordination</span><br>Coordinates with overseas partners to match candidates skills with employer needs</li>
+                        </ul>
+                    </div>
+                      <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Uganda Certificate of Education</span><br>Kitara Junior Makerere</li>
+                            <li><span>Uganda Certificate of Education</span><br>Lubiri High School</li>
+                            <li><span>Uganda Advanced Certificate of Education</span><br>Strive High School(Kawala)</li>
+                            <li><span>Diploma in Business Management</span><br>Makerere University Business School</li>
+                            <li><span>A certificate in Food & Beverages</span><br>Dubai Municipality Community Institutes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Services -->
+     <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My services </h1>
+            <div class="services-list">
+              <div>
+                <i class="fa-solid fa-briefcase"></i>
+                <h2>Recruitment and Labour</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, dolor. Magni est adipisci assumenda magnam, id atque dolore deleniti impedit consequatur in at eos. Perspiciatis sunt velit culpa magni error!</p>
+                <a href="#" class="openModal">Learn More</a>
+              </div>
+              <div>
+                <i class="fa-solid fa-briefcase"></i>
+                <h2>Recruitment and Labour</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, dolor. Magni est adipisci assumenda magnam, id atque dolore deleniti impedit consequatur in at eos. Perspiciatis sunt velit culpa magni error!</p>
+                <a href="#" class="openModal">Learn More</a>
+              </div>
+              <div>
+                <i class="fa-solid fa-briefcase"></i>
+                <h2>Labour and Recruitment Services</h2>
+                <p>Recruiting skilled and unskilled workers for local and overseas jobs <br/>Matching employers with suitable candidates. <br/>Offering labour consultancy and documentation assistance.</p>
+                <a href="#services" class="openModal">Learn More</a>
+              </div>
+            </div>
+        </div>
+     </div>
+     <div class="modal" id="modal">
+        <div class="modal-inner">
+            <h2>Test Popup</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde voluptatem tempore aspernatur non perspiciatis enim! Quaerat enim, voluptatibus voluptatem</p>
+            <button id="closeModal" class="btn btn2">Close</button>
+        </div>
+     </div>
+
+     <!-- Portifolio -->
+<div id="portifolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/download (4).jfif">
+                <div class="layer">
+                <h3>Cleaner Contracts</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequatur perferendis a ab, nostrum iure, dolores.</p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/download (4).jfif">
+                <div class="layer">
+                <h3>Cleaner Contracts</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequatur perferendis a ab, nostrum iure, dolores.</p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/download (4).jfif">
+                <div class="layer">
+                <h3>Cleaner Contracts</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequatur perferendis a ab, nostrum iure, dolores.</p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+</div>
+</div>
+
+        <!-- Contact -->
+        <div id="contact">
+            <div class="container">
+                <div class="row">
+                    <div class="contact-left">
+                        <h1 class="sub-title">Contact Me</h1>
+                        <p><i class="fas fa-paper-plane"></i>hebrainternational2000@gmail.com</p>
+                        <p><i class="fas fa-phone-square-alt"></i>0700721500</p>
+                        <div class="social-icons">
+                            <a href="#" class="fab fa-facebook"></a>
+                            <a href="#" class="fab fa-twitter-square"></a>
+                            <a href="#" class="fab fa-instagram"></a>
+                            <a href="#" class="fab fa-linkedin"></a>
+                        </div>
+                        <a href="images/WEEKLY REPORT.docx" download class="btn btn2">Download CV</a>
+                    </div>
+                    <div class="contact-right">
+                        <form action="">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                            <textarea name="Message" rows="6" placeholder="Your Message" required></textarea>
+                            <button type="submit" class="btn btn2">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>copyright @ Mukiibi Muhammad 2025</p>
+            </div>
+        </div>
+        <script>
+    (function () {
+      const modal = document.getElementById('modal');
+      const closeBtn = document.getElementById('closeModal');
+      const triggers = document.querySelectorAll('.openModal');
+      if (!modal || !triggers.length) return;
+
+      function openModal(e) {
+        e && e.preventDefault();
+        modal.classList.add('active');
+        modal.setAttribute('aria-hidden', 'false');
+        // optionally set dynamic modal content here using e.currentTarget
+      }
+      function closeModal() {
+        modal.classList.remove('active');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+
+      triggers.forEach(btn => btn.addEventListener('click', openModal));
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+      window.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+      window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+    })();
+    </script>
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+        function openmenu(){
+            sidemenu.style.right = "0";
+        }
+        function closemenu(){
+            sidemenu.style.right = "-200px";
+        }
+    </script>
+
+
+
+
+
+    <!-- paste this <script> block just before the closing </body> -->
+// ...existing code...
+<script>
+(function () {
+  // create work pop markup if not already present
+  if (!document.getElementById('workPop')) {
+    const tpl = document.createElement('div');
+    tpl.id = 'workPop';
+    tpl.className = 'work-pop';
+    tpl.setAttribute('aria-hidden', 'true');
+    tpl.innerHTML = `
+      <div class="work-pop-inner" role="dialog" aria-modal="true" aria-labelledby="workPopTitle">
+        <button id="closeWorkPop" class="work-pop-close" aria-label="Close">&times;</button>
+
+        <img id="workPopImage" src="" alt="" style="display:none; max-width:100%; height:auto; margin:0 auto 16px; border-radius:6px;">
+
+        <h2 id="workPopTitle">Project Title</h2>
+        <h4 id="workPopSub" class="pop-subtitle">Short project tagline</h4>
+
+        <p id="workPopDesc">A short descriptive paragraph about this project. This area can include goals, outcomes and any important notes you want visitors to see.</p>
+
+        <ul class="pop-features" id="workPopFeatures" aria-hidden="true" style="display:none;">
+          <li><strong>Scope:</strong> Recruitment campaign</li>
+          <li><strong>Location:</strong> Uganda / Overseas</li>
+          <li><strong>Duration:</strong> 3 months</li>
+        </ul>
+
+        <div class="pop-meta" id="workPopMeta" style="display:none;">
+          <span class="meta-item">Client: ACME Ltd</span>
+          <span class="meta-item">•</span>
+          <span class="meta-item">Date: 2024</span>
+        </div>
+
+        <a id="workPopView" class="work-pop-view" href="#" target="_blank" rel="noopener" style="display:none;">View full image</a>
+
+        <button id="workPopAction" class="work-pop-action">Close</button>
+      </div>
+    `;
+    document.body.appendChild(tpl);
+  }
+
+  const workPop = document.getElementById('workPop');
+  const imgEl = document.getElementById('workPopImage');
+  const titleEl = document.getElementById('workPopTitle');
+  const subEl = document.getElementById('workPopSub');
+  const descEl = document.getElementById('workPopDesc');
+  const featuresEl = document.getElementById('workPopFeatures');
+  const metaEl = document.getElementById('workPopMeta');
+  const viewEl = document.getElementById('workPopView');
+  const closeBtn = document.getElementById('closeWorkPop');
+  const actionBtn = document.getElementById('workPopAction');
+
+  // select anchors inside each .work .layer (no extra markup needed)
+  const triggers = Array.from(document.querySelectorAll('.work .layer a'));
+
+  if (!workPop || triggers.length === 0) return;
+
+  function openPop({ img = '', title = '', sub = '', desc = '', features = [], meta = {} } = {}) {
+    // title / subtitle / description
+    titleEl.textContent = title || 'Project';
+    subEl.textContent = sub || '';
+    descEl.textContent = desc || '';
+
+    // features list (optional)
+    if (features && features.length) {
+      featuresEl.innerHTML = features.map(f => `<li>${f}</li>`).join('');
+      featuresEl.style.display = 'block';
+    } else {
+      featuresEl.style.display = 'none';
+    }
+
+    // meta (optional)
+    if (meta.client || meta.date) {
+      metaEl.innerHTML = `${meta.client ? `<span class="meta-item">Client: ${meta.client}</span>` : ''}${meta.client && meta.date ? '<span class="meta-item">•</span>' : ''}${meta.date ? `<span class="meta-item">Date: ${meta.date}</span>` : ''}`;
+      metaEl.style.display = 'block';
+    } else {
+      metaEl.style.display = 'none';
+    }
+
+    // image
+    if (img) {
+      imgEl.src = img;
+      imgEl.style.display = 'block';
+      viewEl.href = img;
+      viewEl.style.display = 'inline-block';
+    } else {
+      imgEl.style.display = 'none';
+      viewEl.style.display = 'none';
+    }
+
+    // hide title/sub if image-only view desired (keeps design flexible)
+    // here we keep both image and text visible
+
+    workPop.classList.add('open');
+    workPop.setAttribute('aria-hidden', 'false');
+  }
+
+  function closePop() {
+    workPop.classList.remove('open');
+    workPop.setAttribute('aria-hidden', 'true');
+    imgEl.src = '';
+  }
+
+  triggers.forEach(btn => {
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      const parent = btn.closest('.work');
+      const workImg = parent?.querySelector('img');
+      const imgSrc = btn.dataset?.img || workImg?.getAttribute('src') || '';
+      const title = parent?.querySelector('h3')?.textContent || 'Project';
+      const desc = parent?.querySelector('p')?.textContent || '';
+      const sub = parent?.querySelector('h3')?.textContent || ''; // reuse h3 as subtitle if needed
+
+      // example features/meta - adjust as desired or pull from data- attributes
+      const features = [
+        'Scope: Recruitment & placement',
+        'Location: Local & overseas',
+        'Outcome: Matched 120 candidates'
+      ];
+      const meta = { client: 'Private Client', date: '2024' };
+
+      openPop({ img: imgSrc, title, sub, desc, features, meta });
+    });
+  });
+
+  closeBtn?.addEventListener('click', closePop);
+  actionBtn?.addEventListener('click', closePop);
+
+  window.addEventListener('click', function (e) {
+    if (e.target === workPop) closePop();
+  });
+
+  window.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closePop();
+  });
+})();
+</script>
+// ...existing code...
+</body>
+</html>
